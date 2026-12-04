@@ -1,10 +1,14 @@
 # Edge or Luck - ledger fingerprints
 
+
 One line per day: the date (UTC) and the SHA-256 chain head of a private ledger of trading-strategy tests. The ledger records each claim tested, the rule as frozen, and the verdict. Each row carries the hash of its own content plus the previous row's hash, so changing any old row changes every hash after it.
 
+
 Publishing the chain head lets a third party later confirm that an entry existed on that date and was not changed afterwards. No strategy details, code or data are stored here.
+
 
 | Date (UTC) | Ledger rows | Chain head (SHA-256) |
 |---|---|---|
 | 2026-12-03 | 151 | 5ed4eaee741ae1bc9ff3f2c01f10dcc6c7135c0ab8bf601d55359e27fb161e73 |
 | 2026-12-03 (16:45 ET check) | 154 | 8cd004456a1db0980118db348ef80eea1715ca032a5544a173257e562a7d25ff |
+| 2026-12-04 | 168 | 86f3ae2b54747709c229ccf98b62a7183dab42105620f7db30c83910b390e03b |
