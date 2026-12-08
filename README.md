@@ -3,12 +3,24 @@
 
 
 
+
+
+
+
 One line per day: the date (UTC) and the SHA-256 chain head of a private ledger of trading-strategy tests. The ledger records each claim tested, the rule as frozen, and the verdict. Each row carries the hash of its own content plus the previous row's hash, so changing any old row changes every hash after it.
 
 
 
 
+
+
+
+
 Publishing the chain head lets a third party later confirm that an entry existed on that date and was not changed afterwards. No strategy details, code or data are stored here.
+
+
+
+
 
 
 
@@ -20,3 +32,4 @@ Publishing the chain head lets a third party later confirm that an entry existed
 | 2026-12-04 | 168 | 86f3ae2b54747709c229ccf98b62a7183dab42105620f7db30c83910b390e03b |
 | 2026-12-05 | 172 | a524603da937ce50020dacd0b247f37fd7f3cd3db3ece2f69902b28f0e696ba0 |
 | 2026-12-07 | 180 | 087a986ca73e4f88a654cd1e9e7cf9c1aeb756b308ef6387ab099695aca49fac |
+| 2026-12-08 | 201 | cb676581054536fdab644527f9c35d21932f9fc70eeb2e353b699ddc99176cf4 |
